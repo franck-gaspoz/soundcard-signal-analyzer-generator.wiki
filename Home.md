@@ -5,7 +5,7 @@
 </td>
 <td>
 <h1>Sound card Oscilloscope | Signal Analyzer Generator</h1>
-<h2>Welcome to the  Wiki !</h2>
+<h2>Welcome to the Wiki !</h2>
 </td>
 </tr>
 </table>
